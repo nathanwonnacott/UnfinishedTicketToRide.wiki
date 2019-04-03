@@ -20,11 +20,11 @@ The workflow for this project may turn out to be somewhat complicated because I 
 
 Github is a website that lets users host and view git repositories. While it would be possible to complete this assignment without a github account, I highly recommend that you create an account (they're free) so that you can make your own "fork" of this repository to keep track of your work. It will make it much easier to fetch updates if you create your own account.
 
-The [gitting started](gitting_started) milestone page will describe my recommended approach to using git/github for this project.
+The [gitting started](Gitting-Started) milestone page will describe my recommended approach to using git/github for this project.
 
 # Milestones
- 1. ["gitting" started](gitting_started)
- 2. [Loading the game definitions](loading_game_definition)
+ 1. ["gitting" started](Gitting-Started)
+ 2. [Loading the game definitions](Loading-Game-Definition)
  3. Full game startup - TODO
  4. Human Player moving - TODO
  5. Begin AI Player - TODO
