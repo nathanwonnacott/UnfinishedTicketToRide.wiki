@@ -11,7 +11,10 @@ The AI player does not have to be particularly good, but it does have to be able
 
 All of these requirements will be broken down into more detailed [milestones](#Milestones) to be completed throughout the year.
 
-# Using Git/Github
+# Project Workflow
+The workflow for this project may turn out to be somewhat complicated because I will continue updating the partial implementation while students are working on their implementations. This will simulate working in a team environment. One difference between this workflow and a typical team workflow, however, is that you'll be merging my changes into your code, but I wont be merging your changes into mine. In a real world team, everyone would be regularly merging each other's changes into one master branch. We can't really do that with this project though because there will be multiple students that will each have their own implementation. This could potentially lead to some more difficult merging issues as the student branches and my branch diverge over time. If you run into difficulties merging in some of my changes, let me know and I'll help you out.
+
+## Git/Github
 TODO
 
 # Milestones
