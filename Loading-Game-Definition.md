@@ -1,7 +1,7 @@
 # Overview
 The main ticket to ride game has a map of several destinations in the United States. However, there have been multiple subsequent releases that use other geographic locations. Since this is a computer game, we really should be able to make it work for any conceivable map. When you initially open the ticket to ride program, you won't see any map at all. Then you can go to `File`->`New Game` to begin a game with a specified map.
 
-When you select the `New Game` option, it calls the `createNewGame()` method in the [TicketToRideController](https://github.com/nathanwonnacott/UnfinishedTicketToRide/blob/unimplemented/TicketToRide/src/tickettoride/ui/TicketToRideController.java) class and sets the `game` property to a new `GameState` object.
+When you select the `New Game` option, it calls the `createNewGame()` method in the [`TicketToRideController`](https://github.com/nathanwonnacott/UnfinishedTicketToRide/blob/unimplemented/TicketToRide/src/tickettoride/ui/TicketToRideController.java) class and sets the `game` property to a new `GameState` object.
 
 # Current implementation
 The `createNewGame()` method creates a hard coded implementation of `GameState` that contains a few bogus cities. You can basically throw that whole implementation away since it was just created to show a view cities in order to test some drawing code.
