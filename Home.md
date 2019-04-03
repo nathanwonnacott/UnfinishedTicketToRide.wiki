@@ -12,10 +12,21 @@ The AI player does not have to be particularly good, but it does have to be able
 All of these requirements will be broken down into more detailed [milestones](#Milestones) to be completed throughout the year.
 
 # Project Workflow
+
 The workflow for this project may turn out to be somewhat complicated because I will continue updating the partial implementation while students are working on their implementations. This will simulate working in a team environment. One difference between this workflow and a typical team workflow, however, is that you'll be merging my changes into your code, but I wont be merging your changes into mine. In a real world team, everyone would be regularly merging each other's changes into one master branch. We can't really do that with this project though because there will be multiple students that will each have their own implementation. This could potentially lead to some more difficult merging issues as the student branches and my branch diverge over time. If you run into difficulties merging in some of my changes, let me know and I'll help you out.
 
 ## Git/Github
-TODO
+[Git](https://git-scm.com/) is a version control/collaboration tool that, among other things, will allow you to periodically merge my changes into your source code so you can work on your implementation while I am still making improvements to the code base. I'm not going to try to explain all of the details of git in this wiki, but if you do a little research, you should be able to learn most of what you need on your own.
+
+Github is a website that lets users host and view git repositories. While it would be possible to complete this assignment without a github account, I highly recommend that you create an account (they're free) so that you can make your own "fork" of this repository to keep track of your work. It will make it much easier to fetch updates if you create your own account.
+
+The [gitting started](gitting_started) milestone page will describe my recommended approach to using git/github for this project.
 
 # Milestones
-TODO
+ 1. ["gitting" started](gitting_started)
+ 2. [Loading the game definitions](loading_game_definition)
+ 3. Full game startup - TODO
+ 4. Human Player moving - TODO
+ 5. Begin AI Player - TODO
+ 6. Scoring the game - TODO
+ 7. Finish AI Player - TODO
