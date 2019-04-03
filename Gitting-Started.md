@@ -13,10 +13,28 @@ You now have your own repository which is basically a copy of my own. Note that 
 You can use an IDE other than Eclipse, but I will only be writing instructions for eclipse. If you choose something else, then you're on your own. Some may also prefer to do all of the git steps from the command line (not a bad way to go). Just remember that if you do any git commands from the command line, but do your development in Eclipse, make sure to refresh your workspace in eclipse each time that git modifies any files.
 
 ## Cloning your repository
-TODO
+1. Google how to clone a repository in eclipse
+2. Follow the steps
+Note that you might have set up some ssh keys and such, but github has some pretty good instructions.
 ## Making your own branch
-TODO
+The main branch in the unfinished repository is called "unimplemented". You will want to keep all of your changes in a separate branch. Before you make any changes, create your own branch to work in. Again, googling around should help you out here.
+You should then push your branch to your forked repository on github.
 ## Making commits
-TODO
+Git breaks up the change history of source code into commits. I would encourage you to create frequent small commits with descriptive commit messages. This creates a convenient save point you can revert back to if you want and allows you to view the history so that you can remember why you made each change. Each time you make a commit, make sure that you are making the commit on your branch, not on "unimplemented". I also recommend that as you make your commits, that you push them  to your forked repository so that it is saved there as well.
 ## Pulling in updates
-TODO
+I will periodically be making changes to the unimplemented branch in my repository. You will need to be able to merge these changes into your branch in order to complete the assignment. There are a few ways you could approach this, but this is my recommendation:
+ * Make sure that all of your current changes are committed
+ * The first time you are doing this, add my github repository (not your forked one) as second remote. Call it something to make it clear that it is my unfinished repo as opposed to yours.
+ * Checkout the `unimplemented` branch.
+ * Pull from the unimplemented remote
+ * Take a moment to review the changes (there are a few ways to do this on gitlab, git, and eclipse)
+ * Push the changes to your forked remote (optional)
+ * Checkout your working branch
+ * Merge the `unimplemented` branch into your working branch
+ * If there are merge conflicts, then resolve them, and then commit them
+ * Push your branch to your forked remote
+
+Be careful when you have two remotes to make sure that you're always pushing/pulling to/from the appropriate remote
+
+# Issues
+Git is a little tricky to be completely honest. It is very powerful and I love using it, but I would be lying if I said that it never caused me any headaches. The good news is that there are a lot of people out there using it, so you can usually find a lot of help online. Also, feel free to reach out to me via email if/when you run into issues.
