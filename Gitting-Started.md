@@ -6,7 +6,7 @@ I believe that the easiest way to coordinate your changes with mine will be to c
  * Navigate to the [UnfinishedTicketToRide repository](https://github.com/nathanwonnacott/UnfinishedTicketToRide)
  * Click on the "Fork" button
 
-You now have your own repository which is basically a copy of my own. Note that when I make changes to my repository, you will not see them in your fork. You'll have to pull those changes in [manually](#Pulling_in_updates).
+You now have your own repository which is basically a copy of my own. Note that when I make changes to my repository, you will not see them in your fork. You'll have to pull those changes in [manually](#Pulling-in-updates).
 
 # Using Git and Eclipse
 
