@@ -25,8 +25,10 @@ The [gitting started](Gitting-Started) milestone page will describe my recommend
 # Milestones
  1. ["gitting" started](Gitting-Started)
  2. [Loading the game definitions](Loading-Game-Definition)
- 3. Full game startup - TODO
- 4. Human Player moving - TODO
- 5. Begin AI Player - TODO
- 6. Scoring the game - TODO
- 7. Finish AI Player - TODO
+ 3. [Full game startup](Full-Game-Startup)
+ 4. Mover implementation - TODO
+ 5. Game Controller - TODO
+ 6. Human Player moving - TODO
+ 7. Begin AI Player - TODO
+ 8. Scoring the game - TODO
+ 9. Finish AI Player - TODO
