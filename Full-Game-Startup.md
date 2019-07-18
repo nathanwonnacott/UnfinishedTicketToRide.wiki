@@ -15,7 +15,7 @@ Once the map of players is created, then you'll need to instantiate the `GameCon
 This step is fairly simple, but there is one little trick to it. It is bad practice to run long-running methods in the thread used for events/action listeners. The `TicketToRideController.createNewGame()` method will be running in such a thread, so you'll want to run the `GameController.runGame()` method in a new thread. You may or may not want to instantiate the `GameController` in that new thread as well.
 
 # Implement remaining data structures in `GameState`
-Complete the stubbed methods in the `GameState` object (they will be needed in the [Initialize Players](#initialize-players) section). Each method is commented, so just follow the comments.
+Complete the stubbed methods in the `GameState` object (they will be needed in the [Initializing Players](#initializing-players) section). Each method is commented, so just follow the comments.
 
 # Initializing Players
 Player implementations must have a no argument constructor. I recommend that you make the constructor do very little (or perhaps nothing). After instantiating a player, however, there are a few more methods that must be called on it prior to starting the game. You may choose to finish the player initialization inside the `GameController` class, in `TicketToRideController.createNewGame()`, or anywhere else, as long as it is complete prior to the first player's move.
