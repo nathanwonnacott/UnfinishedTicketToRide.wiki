@@ -26,7 +26,6 @@ The following methods must be called with the appropriate arguments in order to 
 * `Player.setDestinationCardsView()`
 * `Player.setNumberOfTrainsRemainingView()`
 * `Player.setFaceUpTransportationCardsView()`
-* `Player.setTransportationCardsMapView()`
 
 Each of these methods is documented in the `Player` class javadoc comments. Note that the purpose of each of the methods that sets a "view" is to give the player visibility into the state of the game without giving the player the ability to actually change the state of the game (other than via executing valid moves with the `Mover` object which will be introduced in the next milestone).
 
